@@ -1,0 +1,25 @@
+print("Olá Mundo")
+
+nome = "Fábio"
+sobrenome = "da Silva Santos"
+idade = "18"
+
+#Declaração de variaveis
+
+print("Seu nome é: " + nome + " " + sobrenome + " e sua idade é: " + idade)
+
+nome = "Fábio"
+sobrenome = "da Silva Santos"
+idade = 18
+
+#Print continuo com concatenação simples
+#Utilizando varios prints para inciar uma nova linha, primeira opção
+print(f"Nome: {nome}")
+print(f"Sobrenome: {sobrenome}")
+print("Idade: {idade}")
+
+#Utilização do \n para iniciar uma nova linha, segunda opção
+
+print(f"Nome: {nome} \nSobrenome: {sobrenome} \nIdade: {idade}")
+
+#Print com concatenação usando o comando f
